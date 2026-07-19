@@ -1,0 +1,37 @@
+{
+  "name": "omni-tools-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing omni-tools' pure tool services (string/json/csv/list/time/number/xml) to AI agents. Tool registry is auto-generated from the omni-tools source with ts-morph.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "omni-tools-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "generate": "tsx scripts/generate.ts",
+    "build": "npm run generate && tsup",
+    "start": "node dist/index.js",
+    "start:http": "node dist/http.js",
+    "dev": "npm run generate && tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "buffer": "^6.0.3",
+    "color": "^4.2.3",
+    "cron-validator": "^1.4.0",
+    "cronstrue": "^3.24.0",
+    "dayjs": "^1.11.21",
+    "diff": "^8.0.4",
+    "fast-xml-parser": "^5.10.1",
+    "i18next": "^26.3.6",
+    "morsee": "^1.0.10",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "ts-morph": "^25.0.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

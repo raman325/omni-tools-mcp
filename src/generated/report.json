@@ -1,0 +1,986 @@
+{
+  "generatedAt": "omni-tools-mcp generate",
+  "omniRoot": "/home/raman/projects/omni-tools",
+  "includedCount": 83,
+  "skipped": [
+    {
+      "tool": "audio/change-speed",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "audio/extract-audio",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "audio/merge-audio",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "audio/trim",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "converters/audio-converter",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "converters/convert-to-jpg",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "converters/convert-to-webp",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "image/generic",
+      "reason": "no service.ts"
+    },
+    {
+      "tool": "image/png",
+      "reason": "no service.ts"
+    },
+    {
+      "tool": "number/generic-calc",
+      "reason": "no service.ts"
+    },
+    {
+      "tool": "pdf/compress-pdf",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "pdf/convert-to-pdf",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "pdf/editor",
+      "reason": "no service.ts"
+    },
+    {
+      "tool": "pdf/extract-images-from-pdf",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "pdf/merge-pdf",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "pdf/pdf-to-epub",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "pdf/pdf-to-png",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "pdf/protect-pdf",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "pdf/rotate-pdf",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "pdf/split-pdf",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "time/time-between-dates",
+      "fn": "calculateTimeBetweenDates",
+      "reason": "unmappable type for 'startDate': Date"
+    },
+    {
+      "tool": "time/time-between-dates",
+      "fn": "formatTimeWithLargestUnit",
+      "reason": "unmappable type for 'difference': import(\"/home/raman/projects/omni-tools/src/pages/tools/time/time-between-dates/"
+    },
+    {
+      "tool": "video/add-audio",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "video/change-speed",
+      "fn": "main",
+      "reason": "unmappable type for 'input': File"
+    },
+    {
+      "tool": "video/compress",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "video/crop-video",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "video/flip",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "video/gif",
+      "reason": "no service.ts"
+    },
+    {
+      "tool": "video/loop",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "video/merge-video",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "video/rotate",
+      "reason": "browser/wasm-bound service"
+    },
+    {
+      "tool": "video/trim",
+      "reason": "no service.ts"
+    },
+    {
+      "tool": "video/video-to-gif",
+      "reason": "no service.ts"
+    },
+    {
+      "tool": "xml/xml-beautifier",
+      "fn": "beautifyXml",
+      "reason": "unmappable type for '_options': import(\"/home/raman/projects/omni-tools/src/pages/tools/xml/xml-beautifier/types"
+    },
+    {
+      "tool": "xml/xml-validator",
+      "fn": "validateXml",
+      "reason": "unmappable type for '_options': import(\"/home/raman/projects/omni-tools/src/pages/tools/xml/xml-validator/types\""
+    }
+  ],
+  "included": [
+    {
+      "name": "csv_change_csv_separator",
+      "tool": "csv",
+      "fn": "changeCsvSeparator",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "csv_csv_rows_to_columns",
+      "tool": "csv",
+      "fn": "csvRowsToColumns",
+      "params": [
+        "input",
+        "emptyValuesFilling",
+        "customFiller",
+        "commentCharacter"
+      ]
+    },
+    {
+      "name": "csv_csv_to_json",
+      "tool": "csv",
+      "fn": "convertCsvToJson",
+      "params": [
+        "csv",
+        "options"
+      ]
+    },
+    {
+      "name": "csv_csv_to_tsv",
+      "tool": "csv",
+      "fn": "csvToTsv",
+      "params": [
+        "input",
+        "delimiter",
+        "quoteCharacter",
+        "commentCharacter",
+        "header",
+        "emptyLines"
+      ]
+    },
+    {
+      "name": "csv_csv_to_xml",
+      "tool": "csv",
+      "fn": "convertCsvToXml",
+      "params": [
+        "csv",
+        "options"
+      ]
+    },
+    {
+      "name": "csv_csv_to_yaml",
+      "tool": "csv",
+      "fn": "main",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "csv_find_incomplete_csv_records",
+      "tool": "csv",
+      "fn": "findIncompleteCsvRecords",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "csv_insert_csv_columns",
+      "tool": "csv",
+      "fn": "main",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "csv_swap_csv_columns",
+      "tool": "csv",
+      "fn": "csvColumnsSwap",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "csv_transpose_csv",
+      "tool": "csv",
+      "fn": "transposeCSV",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "csv_tsv_to_json",
+      "tool": "csv",
+      "fn": "convertTsvToJson",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "json_escape_json",
+      "tool": "json",
+      "fn": "escapeJson",
+      "params": [
+        "input",
+        "wrapInQuotesFlag"
+      ]
+    },
+    {
+      "name": "json_json_comparison",
+      "tool": "json",
+      "fn": "compareJson",
+      "params": [
+        "json1",
+        "json2",
+        "format"
+      ]
+    },
+    {
+      "name": "json_json_to_csv",
+      "tool": "json",
+      "fn": "convertJsonToCsv",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "json_json_to_xml",
+      "tool": "json",
+      "fn": "convertJsonToXml",
+      "params": [
+        "json",
+        "options"
+      ]
+    },
+    {
+      "name": "json_minify",
+      "tool": "json",
+      "fn": "minifyJson",
+      "params": [
+        "text"
+      ]
+    },
+    {
+      "name": "json_prettify",
+      "tool": "json",
+      "fn": "beautifyJson",
+      "params": [
+        "text",
+        "indentationType",
+        "spacesCount"
+      ]
+    },
+    {
+      "name": "json_sort",
+      "tool": "json",
+      "fn": "sortJson",
+      "params": [
+        "text",
+        "options"
+      ]
+    },
+    {
+      "name": "json_stringify",
+      "tool": "json",
+      "fn": "stringifyJson",
+      "params": [
+        "input",
+        "indentationType",
+        "spacesCount",
+        "escapeHtml"
+      ]
+    },
+    {
+      "name": "json_validate_json",
+      "tool": "json",
+      "fn": "validateJson",
+      "params": [
+        "input"
+      ]
+    },
+    {
+      "name": "list_duplicate",
+      "tool": "list",
+      "fn": "duplicateList",
+      "params": [
+        "splitOperatorType",
+        "splitSeparator",
+        "joinSeparator",
+        "input",
+        "concatenate",
+        "reverse",
+        "copy"
+      ]
+    },
+    {
+      "name": "list_find_most_popular",
+      "tool": "list",
+      "fn": "TopItemsList",
+      "params": [
+        "splitOperatorType",
+        "sortingMethod",
+        "displayFormat",
+        "splitSeparator",
+        "input",
+        "deleteEmptyItems",
+        "ignoreItemCase",
+        "trimItems"
+      ]
+    },
+    {
+      "name": "list_find_unique",
+      "tool": "list",
+      "fn": "findUniqueCompute",
+      "params": [
+        "splitOperatorType",
+        "splitSeparator",
+        "joinSeparator",
+        "input",
+        "deleteEmptyItems",
+        "trimItems",
+        "caseSensitive",
+        "absolutelyUnique"
+      ]
+    },
+    {
+      "name": "list_group",
+      "tool": "list",
+      "fn": "chunkList",
+      "params": [
+        "splitOperatorType",
+        "splitSeparator",
+        "input",
+        "chunkNumber",
+        "itemSeparator",
+        "leftWrap",
+        "rightWrap",
+        "chunkSeparator",
+        "deleteEmptyItems",
+        "padNonFullChunk",
+        "paddingChar"
+      ]
+    },
+    {
+      "name": "list_reverse",
+      "tool": "list",
+      "fn": "reverseList",
+      "params": [
+        "splitOperatorType",
+        "splitSeparator",
+        "joinSeparator",
+        "input"
+      ]
+    },
+    {
+      "name": "list_rotate",
+      "tool": "list",
+      "fn": "rotateList",
+      "params": [
+        "splitOperatorType",
+        "input",
+        "splitSeparator",
+        "joinSeparator",
+        "right",
+        "step"
+      ]
+    },
+    {
+      "name": "list_shuffle",
+      "tool": "list",
+      "fn": "shuffleList",
+      "params": [
+        "splitOperatorType",
+        "input",
+        "splitSeparator",
+        "joinSeparator",
+        "length"
+      ]
+    },
+    {
+      "name": "list_sort",
+      "tool": "list",
+      "fn": "Sort",
+      "params": [
+        "sortingMethod",
+        "splitOperatorType",
+        "input",
+        "increasing",
+        "splitSeparator",
+        "joinSeparator",
+        "removeDuplicated",
+        "caseSensitive"
+      ]
+    },
+    {
+      "name": "list_truncate",
+      "tool": "list",
+      "fn": "truncateList",
+      "params": [
+        "splitOperatorType",
+        "input",
+        "splitSeparator",
+        "joinSeparator",
+        "end",
+        "length"
+      ]
+    },
+    {
+      "name": "list_unwrap",
+      "tool": "list",
+      "fn": "unwrapList",
+      "params": [
+        "splitOperatorType",
+        "input",
+        "splitSeparator",
+        "joinSeparator",
+        "deleteEmptyItems",
+        "multiLevel",
+        "trimItems",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "name": "list_wrap",
+      "tool": "list",
+      "fn": "wrapList",
+      "params": [
+        "splitOperatorType",
+        "input",
+        "splitSeparator",
+        "joinSeparator",
+        "deleteEmptyItems",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "name": "number_arithmetic_sequence",
+      "tool": "number",
+      "fn": "generateArithmeticSequence",
+      "params": [
+        "firstTerm",
+        "commonDifference",
+        "numberOfTerms",
+        "separator"
+      ]
+    },
+    {
+      "name": "number_byte_converter",
+      "tool": "number",
+      "fn": "byteConverter",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "number_generate",
+      "tool": "number",
+      "fn": "listOfIntegers",
+      "params": [
+        "first_value",
+        "number_of_numbers",
+        "step",
+        "separator"
+      ]
+    },
+    {
+      "name": "number_random_number_generator_format_numbers",
+      "tool": "number",
+      "fn": "formatNumbers",
+      "params": [
+        "numbers",
+        "separator",
+        "allowDecimals"
+      ]
+    },
+    {
+      "name": "number_random_number_generator_generate_random_numbers",
+      "tool": "number",
+      "fn": "generateRandomNumbers",
+      "params": [
+        "options"
+      ]
+    },
+    {
+      "name": "number_random_number_generator_validate_input",
+      "tool": "number",
+      "fn": "validateInput",
+      "params": [
+        "options"
+      ]
+    },
+    {
+      "name": "number_random_port_generator_format_ports",
+      "tool": "number",
+      "fn": "formatPorts",
+      "params": [
+        "ports",
+        "separator"
+      ]
+    },
+    {
+      "name": "number_random_port_generator_generate_random_ports",
+      "tool": "number",
+      "fn": "generateRandomPorts",
+      "params": [
+        "options"
+      ]
+    },
+    {
+      "name": "number_random_port_generator_get_port_range_info",
+      "tool": "number",
+      "fn": "getPortRangeInfo",
+      "params": [
+        "portRange"
+      ]
+    },
+    {
+      "name": "number_random_port_generator_validate_input",
+      "tool": "number",
+      "fn": "validateInput",
+      "params": [
+        "options"
+      ]
+    },
+    {
+      "name": "number_sum",
+      "tool": "number",
+      "fn": "compute",
+      "params": [
+        "input",
+        "extractionType",
+        "printRunningSum",
+        "separator"
+      ]
+    },
+    {
+      "name": "string_base64",
+      "tool": "string",
+      "fn": "base64",
+      "params": [
+        "input",
+        "encode"
+      ]
+    },
+    {
+      "name": "string_censor",
+      "tool": "string",
+      "fn": "censorText",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "string_create_palindrome",
+      "tool": "string",
+      "fn": "createPalindromeList",
+      "params": [
+        "input",
+        "lastChar",
+        "multiLine"
+      ]
+    },
+    {
+      "name": "string_email_extractor",
+      "tool": "string",
+      "fn": "extractEmails",
+      "params": [
+        "input",
+        "unique"
+      ]
+    },
+    {
+      "name": "string_extract_substring",
+      "tool": "string",
+      "fn": "extractSubstring",
+      "params": [
+        "input",
+        "start",
+        "length",
+        "multiLine",
+        "reverse"
+      ]
+    },
+    {
+      "name": "string_hidden_character_detector",
+      "tool": "string",
+      "fn": "analyzeHiddenCharacters",
+      "params": [
+        "text",
+        "options"
+      ]
+    },
+    {
+      "name": "string_join",
+      "tool": "string",
+      "fn": "mergeText",
+      "params": [
+        "text",
+        "deleteBlankLines",
+        "deleteTrailingSpaces",
+        "joinCharacter"
+      ]
+    },
+    {
+      "name": "string_palindrome",
+      "tool": "string",
+      "fn": "palindromeList",
+      "params": [
+        "splitOperatorType",
+        "input",
+        "separator"
+      ]
+    },
+    {
+      "name": "string_password_generator",
+      "tool": "string",
+      "fn": "generatePassword",
+      "params": [
+        "options"
+      ]
+    },
+    {
+      "name": "string_quote",
+      "tool": "string",
+      "fn": "stringQuoter",
+      "params": [
+        "input",
+        "leftQuote",
+        "rightQuote",
+        "doubleQuotation",
+        "emptyQuoting",
+        "multiLine"
+      ]
+    },
+    {
+      "name": "string_randomize_case",
+      "tool": "string",
+      "fn": "randomizeCase",
+      "params": [
+        "input"
+      ]
+    },
+    {
+      "name": "string_remove_duplicate_lines",
+      "tool": "string",
+      "fn": "removeDuplicateLines",
+      "params": [
+        "text",
+        "options"
+      ]
+    },
+    {
+      "name": "string_repeat",
+      "tool": "string",
+      "fn": "repeatText",
+      "params": [
+        "options",
+        "text"
+      ]
+    },
+    {
+      "name": "string_reverse",
+      "tool": "string",
+      "fn": "stringReverser",
+      "params": [
+        "input",
+        "multiLine",
+        "emptyItems",
+        "trim"
+      ]
+    },
+    {
+      "name": "string_rot13",
+      "tool": "string",
+      "fn": "rot13",
+      "params": [
+        "input"
+      ]
+    },
+    {
+      "name": "string_rotate",
+      "tool": "string",
+      "fn": "rotateString",
+      "params": [
+        "input",
+        "step",
+        "right",
+        "multiLine"
+      ]
+    },
+    {
+      "name": "string_slug_generator",
+      "tool": "string",
+      "fn": "slugGenerator",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "string_split",
+      "tool": "string",
+      "fn": "compute",
+      "params": [
+        "splitSeparatorType",
+        "input",
+        "symbolValue",
+        "regexValue",
+        "lengthValue",
+        "chunksValue",
+        "charBeforeChunk",
+        "charAfterChunk",
+        "outputSeparator"
+      ]
+    },
+    {
+      "name": "string_statistic",
+      "tool": "string",
+      "fn": "textStatistics",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "string_text_compare",
+      "tool": "string",
+      "fn": "compareTextsHtml",
+      "params": [
+        "textA",
+        "textB",
+        "level"
+      ]
+    },
+    {
+      "name": "string_text_replacer",
+      "tool": "string",
+      "fn": "replaceText",
+      "params": [
+        "options",
+        "text"
+      ]
+    },
+    {
+      "name": "string_to_morse",
+      "tool": "string",
+      "fn": "compute",
+      "params": [
+        "input",
+        "dotSymbol",
+        "dashSymbol"
+      ]
+    },
+    {
+      "name": "string_truncate",
+      "tool": "string",
+      "fn": "truncateText",
+      "params": [
+        "options",
+        "text"
+      ]
+    },
+    {
+      "name": "string_unicode",
+      "tool": "string",
+      "fn": "unicode",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "string_uppercase",
+      "tool": "string",
+      "fn": "UppercaseInput",
+      "params": [
+        "input"
+      ]
+    },
+    {
+      "name": "string_url_decode",
+      "tool": "string",
+      "fn": "decodeString",
+      "params": [
+        "input"
+      ]
+    },
+    {
+      "name": "string_url_editor_create_query_param",
+      "tool": "string",
+      "fn": "createQueryParam",
+      "params": [
+        "key",
+        "value"
+      ]
+    },
+    {
+      "name": "string_url_editor_generate_url",
+      "tool": "string",
+      "fn": "generateUrl",
+      "params": [
+        "parsed"
+      ]
+    },
+    {
+      "name": "string_url_editor_parse_url",
+      "tool": "string",
+      "fn": "parseUrl",
+      "params": [
+        "input"
+      ]
+    },
+    {
+      "name": "string_url_encode",
+      "tool": "string",
+      "fn": "encodeString",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "time_check_leap_years",
+      "tool": "time",
+      "fn": "checkLeapYear",
+      "params": [
+        "input"
+      ]
+    },
+    {
+      "name": "time_convert_days_to_hours",
+      "tool": "time",
+      "fn": "convertDaysToHours",
+      "params": [
+        "input",
+        "hoursFlag"
+      ]
+    },
+    {
+      "name": "time_convert_hours_to_days",
+      "tool": "time",
+      "fn": "convertHoursToDays",
+      "params": [
+        "input",
+        "accuracy",
+        "daysFlag"
+      ]
+    },
+    {
+      "name": "time_convert_seconds_to_time",
+      "tool": "time",
+      "fn": "convertSecondsToTime",
+      "params": [
+        "input",
+        "paddingFlag"
+      ]
+    },
+    {
+      "name": "time_convert_time_to_decimal",
+      "tool": "time",
+      "fn": "convertTimeToDecimal",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "time_convert_time_to_seconds",
+      "tool": "time",
+      "fn": "convertTimetoSeconds",
+      "params": [
+        "input"
+      ]
+    },
+    {
+      "name": "time_convert_unix_to_date",
+      "tool": "time",
+      "fn": "UnixDateConverter",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "time_crontab_guru",
+      "tool": "time",
+      "fn": "main",
+      "params": [
+        "input"
+      ]
+    },
+    {
+      "name": "time_discord_timestamp",
+      "tool": "time",
+      "fn": "DiscordTimestampGenerator",
+      "params": [
+        "input",
+        "options"
+      ]
+    },
+    {
+      "name": "time_time_between_dates_get_time_with_timezone",
+      "tool": "time",
+      "fn": "getTimeWithTimezone",
+      "params": [
+        "dateString",
+        "timeString",
+        "timezone"
+      ]
+    },
+    {
+      "name": "time_truncate_clock_time",
+      "tool": "time",
+      "fn": "truncateClockTime",
+      "params": [
+        "input",
+        "onlySeconds",
+        "zeroPrint",
+        "zeroPadding"
+      ]
+    }
+  ]
+}
