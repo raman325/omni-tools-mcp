@@ -10,7 +10,7 @@ console.log(`tools listed: ${tools.length}`);
 
 const calls = [
   ['string_join', { text: 'a \nb\n\nc ', joinCharacter: '-' }],
-  ['json_prettify', { text: '{"b":1,"a":[2,3]}', indentationType: 'space', spacesCount: 2 }],
+  ['json_prettify', { text: '{"b":1,"a":[2,3]}', options: { indentationType: 'space', spacesCount: 2 } }],
   ['csv_csv_to_json', { csv: 'name,age\nalice,30\nbob,25' }],
   ['list_sort', { sortingMethod: 'alphabetic', splitOperatorType: 'symbol', input: 'b\na\nc', increasing: true, splitSeparator: '\n', joinSeparator: '\n', removeDuplicated: false, caseSensitive: false }],
   ['time_crontab_guru', { input: '*/5 * * * *' }],
